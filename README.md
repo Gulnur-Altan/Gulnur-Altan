@@ -134,7 +134,7 @@ src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExOGh2N2tmdDN3YjNmcG8wMjNre
 
 <p align="left">
 
-[![CoderLegion Stats](https://coderlegion.com/profile-stats-badge/glnr.svg)](https://coderlegion.com/user/glnr)
+[![CoderCard for @glnr](https://coderlegion.com/codercard/glnr.svg)](https://coderlegion.com/user/glnr?ref=5879&utm_source=codercard&utm_medium=embed)
 
 </p>
 
