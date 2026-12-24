@@ -105,7 +105,6 @@ src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExOGh2N2tmdDN3YjNmcG8wMjNre
     <a href="https://dev.to/glnurltn"><img src="images/badge5.webp" alt="gulnur" width="45" height="45"/></a>
     <a href="https://dev.to/glnurltn"><img src="images/badge6.webp" alt="gulnur" width="45" height="45"/></a>
     <a href="https://dev.to/glnurltn"><img src="images/badge7.webp" alt="gulnur" width="45" height="45"/></a>
-    <a href="https://dev.to/glnurltn"><img src="images/badge8.webp" alt="gulnur" width="45" height="45"/></a>
     <a href="https://dev.to/glnurltn"><img src="images/badge9.webp" alt="gulnur" width="45" height="45"/></a>
     <a href="https://dev.to/glnurltn"><img src="images/badge10.webp" alt="gulnur" width="45" height="45"/></a>
     <a href="https://dev.to/glnurltn"><img src="images/badge15.webp" alt="gulnur" width="45" height="45"/></a>
@@ -115,6 +114,8 @@ src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExOGh2N2tmdDN3YjNmcG8wMjNre
     <a href="https://dev.to/glnurltn"><img src="images/badge14.webp" alt="gulnur" width="45" height="45"/></a>
     <a href="https://dev.to/glnurltn"><img src="images/badge16.webp" alt="gulnur" width="45" height="45"/></a>
     <a href="https://dev.to/glnurltn"><img src="images/badge17.webp" alt="gulnur" width="45" height="45"/></a>
+    <a href="https://dev.to/glnurltn"><img src="images/badge8.webp" alt="gulnur" width="45" height="45"/></a>
+    <a href="https://dev.to/glnurltn"><img src="images/badge18.webp" alt="gulnur" width="45" height="45"/></a>
 </p>
 
 ---
