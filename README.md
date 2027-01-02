@@ -15,7 +15,7 @@
 <p align="center">
  <a href="https://dev.to/glnurltn">
     <img
-      src="./assets/dev-followers.svg?v=750"
+      src="./assets/dev-followers.svg?v=751"
       alt="DEV.to followers"
     />
   </a>
